@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template | QD Design</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="css/modern-style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="frame">
+        <header class="main-header"></header>
+        <nav class="main-nav"></nav>
+        <div class="banner-slider-container"></div>
+        <main class="content">
+            <div class="content-wrapper">
+                <div class="main-content">
+                    <div class="content-test">
+                        <h1>Typography Test</h1>
+                        <h2>Navigation Links</h2>
+                        <p>Test the main navigation menu above to ensure proper functionality across all aspects of the interface. All links should work seamlessly when clicked, and the dropdown menus should appear smoothly when hovering over parent items. Pay special attention to multi-level dropdowns to verify that they cascade properly and remain accessible while navigating through the menu structure.</p>
+                        
+                        <h3>Sidebar Components</h3>
+                        <p>Thoroughly test the sidebar search form functionality by entering various search terms and verifying the results. Try searching with single words, phrases, and partial matches to ensure the search algorithm works as intended. The social media buttons should properly link to their respective platforms when clicked, opening in new tabs while maintaining the expected styling and hover states. Verify that all sidebar components maintain proper spacing and alignment.</p>
+                        
+                        <h4>Modal Testing</h4>
+                        <p>Test the modal system by clicking the "Search Help" link in the sidebar. The modal should animate smoothly into view with the proper overlay backdrop. Verify all closing mechanisms: the X button in the top right should dismiss the modal, clicking anywhere in the overlay should close it, and pressing the ESC key should provide keyboard accessibility for closing. The modal content should be properly centered and responsive, with scrolling enabled for longer content when needed.</p>
+                        
+                        <h5>Responsive Layout</h5>
+                        <p>Conduct thorough responsive testing by resizing the browser window through various breakpoints. The layout should gracefully adjust to different screen sizes, with content reflow and restructuring occurring at appropriate widths. Verify that images scale properly, text remains readable, and interactive elements maintain their functionality across all viewport sizes. Pay special attention to navigation behavior and sidebar positioning as the screen width changes.</p>
+                        
+                        <h6>Interactive Elements</h6>
+                        <p>Perform comprehensive testing of all interactive elements throughout the interface. Every button should display appropriate hover states with smooth transitions, links should change color consistently when hovered over, and all click interactions should provide clear feedback to the user. Verify that focus states are visible for keyboard navigation, that button clicks register properly, and that all interactive elements maintain their styling and behavior across different browser windows and device sizes.</p>
+                        
+                        <div class="button-group" style="display: flex; gap: 12px;">
+                            <div class="button-container" data-url="new-shipment.html" data-text="What's New" data-button-type="light" data-text-size="reg" data-width="fit"></div>
+                            <div class="button-container" data-url="contact.html" data-text="Contact us" data-button-type="brand" data-text-size="reg" data-width="fit"></div>
+                            <div class="button-container" data-url="outlet.html" data-text="Outlet" data-button-type="red" data-text-size="lrg" data-width="fit"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sidebar-container" 
+                    data-show-social="true" 
+                    data-show-quicklinks="false"
+                    data-show-products-list="true">
+                </div>
+            </div>
+            <div class="footer-quick-links-container"></div>
+        </main>
+    </div>
+    <footer class="main-footer"></footer>
+    <div class="modal-container"></div>
+    
+    <script type="module" src="js/app.js"></script>
+</body>
+</html> 

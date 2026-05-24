@@ -1,0 +1,12 @@
+{
+  "name": "qingdao-website",
+  "version": "1.0.0",
+  "description": "QD Design Website",
+  "scripts": {
+    "start": "serve",
+    "build": "echo 'No build step required'"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+} 
